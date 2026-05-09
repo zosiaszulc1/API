@@ -39,9 +39,9 @@ public static class AppData
         new Room
         {
             Id = 4,
-            Name = "Sala 404",
+            Name = "Sala 304",
             BuildingCode = "C",
-            Floor = 4,
+            Floor = 3,
             Capacity = 50,
             HasProjector = true,
             IsActive = false
@@ -95,5 +95,4 @@ public static class AppData
             Status = "planned"
         }
     ];
-}
 }
